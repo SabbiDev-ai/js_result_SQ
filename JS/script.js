@@ -1,30 +1,28 @@
-let email = "sabbi.dev@gmail.com"
-let password = 35775
-let phone = 0153712278
+let marks = 88
 
-if (
-    email == "sabbi.devr@gmail.com"
+if( marks >=33 && marks <40){
+    console.log("D");
+}
+
+else if(marks >=40 && marks <50){
+    console.log("C")
+}
+else if(marks >=50 && marks <60){
+    console.log("B");
+    
+}
+else if(
+    marks >= 60 && marks <70
 ){
-    console.log("Gmail worked");
-    
-}
-else {
-    console.log("gmail o bole keu vul lekhe");
-    
+    console.log(-A)
 }
 
-if (password == 357753){
-    console.log("Pass woked")
+else if(marks >=70 && marks <=80){
+    console.log(A);
+}
+else if (marks>=80) {
+    console.log("A+")
 }
 else {
-    console.log("Pass o bole keu vul lekhe");
-    
-}
-if (phone==01537122781) {
-    console.log("Phone worked");
-    
-}
-else {
-    console.log("Cutiya sala");
-    
+    console.log("F")
 }
