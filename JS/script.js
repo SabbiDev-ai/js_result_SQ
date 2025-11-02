@@ -1,28 +1,6 @@
-let marks = 88
+let marks = 10000000001
 
-if( marks >=33 && marks <40){
-    console.log("D");
-}
-
-else if(marks >=40 && marks <50){
-    console.log("C")
-}
-else if(marks >=50 && marks <60){
-    console.log("B");
+if (marks <0 ||marks >100){
+    console.log("Ganja komai khao mama");
     
-}
-else if(
-    marks >= 60 && marks <70
-){
-    console.log(-A)
-}
-
-else if(marks >=70 && marks <=80){
-    console.log(A);
-}
-else if (marks>=80) {
-    console.log("A+")
-}
-else {
-    console.log("F")
 }
